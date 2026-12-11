@@ -8,4 +8,4 @@ w=open(O+'/'+f[:-2]+'out','w')
 for _ in range(next(a)):
  n=next(a);t=[]
  for _ in range(n):x=next(a);j=bisect.bisect_left(t,x);t[j:j+1]=x,
- print(len(t),file=w)
+ print(len(t), file=w)
